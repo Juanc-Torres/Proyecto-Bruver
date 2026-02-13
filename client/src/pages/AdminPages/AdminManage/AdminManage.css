@@ -1,0 +1,231 @@
+.agr-page {
+  background: #f4efe8;
+  min-height: 100vh;
+  padding: 24px 16px 80px;
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.agr-page * {
+  box-sizing: border-box;
+}
+
+.agr-page .agr-title {
+  font-family: "Lora", serif;
+  color: #6bb3a7;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 70px;
+  font-size: 34px;
+  text-align: center;
+}
+
+.agr-page .agr-section {
+  width: 100%;
+  max-width: 1200px;
+  margin-bottom: 90px;
+}
+
+.agr-page .agr-section-title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.agr-page .agr-subtitle {
+  font-family: "Lora", serif;
+  color: #3a2f2a;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+/* .agr-page .agr-table-wrap {
+  width: 100%;
+}
+ */
+.agr-page .agr-table {
+  width: 100%;
+  table-layout: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border-radius: 22px;
+  border: 2px solid #246B64;
+  box-shadow: rgba(58, 47, 42, 0.18) 0px 30px 30px -20px;
+  overflow: hidden;
+}
+
+.agr-page .agr-table thead th {
+  background: #A6C8B7;
+  color: #4A2E24;
+  font-weight: 700;
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #246B64;
+}
+
+.agr-page .agr-table td {
+  padding: 14px;
+  font-weight: 600;
+  color: #4A2E24;
+  text-align: center;
+  border-top: 1px solid #246B64;
+}
+
+.agr-page .agr-table td + td,
+.agr-page .agr-table th + th {
+  border-left: 1px solid #246B64;
+}
+
+.agr-page .agr-table tbody tr:hover {
+  background: rgba(166, 200, 183, 0.25);
+}
+
+.agr-page .agr-table th:last-child,
+.agr-page .agr-table td:last-child {
+  width: 340px;
+}
+
+.agr-page .agr-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.agr-page .agr-pill {
+  background: #ffffff;
+  color: #246B64;
+  border: 1.5px solid #246B64;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+}
+
+.agr-page .agr-pill:hover {
+  background: #246B64;
+  color: #ffffff;
+}
+
+.agr-page .agr-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 1px;
+  flex-wrap: wrap;
+}
+
+.agr-page .agr-create,
+.agr-page .agr-back {
+  margin-top: 32px;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  border-radius: 999px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.agr-page .agr-create {
+  background: #6bb3a7;
+}
+
+.agr-page .agr-back {
+  background: rgba(108, 101, 94, 0.9);
+}
+
+.agr-page .agr-back:hover,
+.agr-page .agr-create:hover {
+  background: #6bb3a7;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(107, 179, 167, 0.35);
+}
+
+@media (max-width: 768px) {
+  .agr-page .agr-table {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .agr-page .agr-table,
+  .agr-page .agr-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .agr-page .agr-table thead {
+    display: none;
+  }
+
+  .agr-page .agr-table-wrap {
+    display: flex;
+    justify-content: center;
+  }
+
+  .agr-page .agr-table tr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto 28px;
+    background: #eef6f3;
+    border-radius: 22px;
+    padding: 22px 18px;
+    border: 2px solid #246B64;
+    box-shadow: 0 14px 26px rgba(0, 0, 0, 0.14);
+  }
+
+  .agr-page .agr-table td {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 6px 0;
+    border: none;
+    font-size: 13px;
+  }
+
+  .agr-page .agr-table td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    color: #6a5a50;
+    margin-right: 4px;
+  }
+
+  .agr-page .agr-table td + td,
+  .agr-page .agr-table th + th {
+    border-left: none;
+  }
+
+  .agr-page .agr-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .agr-page .agr-pill {
+    width: 100%;
+    max-width: 240px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,264 @@
+.admin-section {
+  background: #f4efe8;
+  min-height: calc(100vh - 160px);
+  padding: 40px 20px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-section .title {
+  font-family: "Lora", serif;
+  color: #6bb3a7;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.admin-section .profile-card {
+  width: 100%;
+  max-width: 900px;
+  background: #f3e5d6;
+  border-radius: 18px;
+  padding: 32px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.admin-section .info-block {
+  flex: 1;
+}
+
+.admin-section .info-block h3 {
+  font-family: "Lora", serif;
+  font-size: 22px;
+  color: #3a2f2a;
+  margin: 0;
+}
+
+.admin-section .info-block h3,
+.admin-section .info-block .edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-section .edit-btn {
+  background: none;
+  border: none;
+  color: #6bb3a7;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 2px;
+  padding: 4px 10px;
+  transform: translateX(2px);
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.admin-section .edit-btn:hover,
+.admin-section .edit-btn:focus {
+  background: rgba(166, 200, 183, 0.35);
+  color: #4A2E24;
+  outline: none;
+}
+
+.admin-section table {
+  width: 100%;
+  background: #ecd9c8;
+  border-radius: 20px;
+  padding: 18px 20px;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.admin-section table td {
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #6a5a50;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.admin-section table tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-section .profile-img {
+  width: 260px;
+  height: 260px;
+  border-radius: 18px;
+  background: #dedede;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+.admin-section .options-wrapper {
+  margin-top: 90px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  width: 100%;
+  align-items: center;
+}
+
+.admin-section .row-top,
+.admin-section .row-bottom {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+
+.admin-section .option-card {
+  width: 220px;
+  height: 160px;
+  background: #ffffff;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  padding-top: 36px;
+  overflow: visible;
+  transition: transform 0.25s ease;
+}
+
+.admin-section .option-card i {
+  font-size: 64px;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.admin-section .option-header {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6bb3a7;
+  color: white;
+  padding: 10px 50px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 14px;
+  border-radius: 999px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.admin-section .option-card::before,
+.admin-section .option-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  border-radius: 22px;
+  z-index: -1;
+  transition: transform 0.25s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.admin-section .option-card::before {
+  transform: translateY(-4px) rotate(-2deg);
+}
+
+.admin-section .option-card::after {
+  transform: translateY(4px) rotate(2deg);
+}
+
+.admin-section .option-card:hover {
+  transform: rotate(2deg);
+}
+
+.admin-section .option-card:hover::before {
+  transform: translateY(-8px) rotate(-4deg);
+}
+
+.admin-section .option-card:hover::after {
+  transform: translateY(8px) rotate(4deg);
+}
+
+.admin-section .back-btn {
+  margin-top: 110px;
+  margin-bottom: 10px;
+  background: rgba(108, 101, 94, 0.9);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.admin-section .back-btn:hover {
+  background: #6bb3a7;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(107, 179, 167, 0.35);
+}
+
+@media (max-width: 768px) {
+  .admin-section .profile-card {
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 20px;
+    gap: 18px;
+  }
+
+  .admin-section .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  .admin-section .info-block {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .admin-section table {
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .admin-section table td {
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+
+  .admin-section .options-wrapper {
+    gap: 48px;
+  }
+
+  .admin-section .row-top,
+  .admin-section .row-bottom {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .admin-section .back-btn {
+    margin-top: 60px;
+    padding: 8px 18px;
+    font-size: 13px;
+    letter-spacing: 0.2px;
+    align-self: center;
+  }
+}

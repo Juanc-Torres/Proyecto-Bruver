@@ -1,0 +1,170 @@
+
+body {
+  background-color: #f4efe8;
+  font-family: "Raleway", sans-serif;
+}
+
+.forgotpass-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 200px;
+  padding-bottom: 228px;
+}
+
+.forgotpass-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 3em;
+  padding-left: 3em;
+  padding-right: 3em;
+  padding-bottom: 2.6em;
+  width: 620px;
+  background-color: #E6D3C2;
+  border: 2px dashed #6bb3a7;
+  border-radius: 28px;
+  box-shadow: 
+    0 0 0 4px #E6D3C2,
+    4px 4px 12px rgba(0, 0, 0, 0.25);
+  transition: 0.4s ease-in-out;
+  animation: cardIn 0.8s ease-out both;
+}
+
+.forgotpass-card:hover {
+  box-shadow: 
+    0 0 0 4px #E6D3C2,
+    6px 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.forgotpass-card h2 {
+  color: #6aafa5;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  font-size: 2.4rem;
+  letter-spacing: 0.35em;
+  text-align: center;
+  padding: 0.6em 0 1.2em;
+}
+
+.mb-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.mb-3 label {
+  color: #1f1f1f;
+}
+
+.mb-3 input {
+  outline: none;
+  padding: 0.7em;
+  border: 1px solid #6bb3a7;
+  color: #1f1f1f;
+  width: 18em;
+  height: 3.1em;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease-in-out;
+}
+
+.mb-3 input::placeholder {
+  color: #6bb3a789;
+}
+
+.mb-3 input:focus {
+  box-shadow: 0 6px 18px rgba(107, 179, 167, 0.35);
+  transform: translateY(-1px);
+}
+
+.text-danger {
+  font-size: 0.85rem;
+  margin-top: 6px;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.4em;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+
+
+.button_forgot {
+  border-radius: 14px;
+  border: none;
+  padding: 1em 2.6em;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  color: white;
+  background-color: #6bb3a7;
+  cursor: pointer;
+  transition: 0.35s ease-in-out;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.button_back {
+   border-radius: 14px;
+  border: none;
+  padding: 1em 2.6em;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  color: #6bb3a7;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.35s ease-in-out;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.button_forgot:hover {
+  opacity: 0.85;
+}
+
+.button_forgot:active {
+  transform: translateX(2px) translateY(2px);
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .forgotpass-page {
+    padding-top: 90px;
+    padding-bottom: 60px;
+  }
+
+  .forgotpass-card {
+    width: 90%;
+    padding: 2.2rem 1.2rem;
+  }
+
+  .forgotpass-card h2 {
+    font-size: 1.6rem;
+    letter-spacing: 0.18em;
+    padding: 0.4em 0 0.8em; 
+  }
+
+  .mb-3 input {
+    width: 100%;
+  }
+}
+
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

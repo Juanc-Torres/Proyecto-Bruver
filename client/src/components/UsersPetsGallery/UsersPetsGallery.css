@@ -1,0 +1,123 @@
+.petsGallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  padding: 20px;
+}
+
+.petCard {
+  width: 280px;
+  height: 320px;
+  background: #f8eadf;
+  border-radius: 28px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: rgba(58, 47, 42, 0.18) 30px 30px -20px;
+  margin: 1rem;
+}
+
+.petImage {
+  position: absolute;
+  inset: 4px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #1f5953;
+  z-index: 1;
+}
+
+.petImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.petInfo {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 6px;
+  height: 76px;
+  background: #6bb3a7;
+  border-radius: 22px;
+  padding: 14px;
+  color: white;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: height 0.45s ease, transform 0.45s ease;
+}
+
+.petInfo h3,
+.petInfo h4,
+.petInfo p {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.petActions {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.35s ease;
+}
+
+.petBtn {
+  background: #ffffff;
+  color: #246b64;
+  border: 1px solid #246b64;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.petBtn:hover {
+  background: #246b64;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.petBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.petBtn.danger {
+  background: #ffffff;
+  color: #8a6b52;
+  border-color: #8a6b52;
+}
+
+.petBtn.danger:hover {
+  background: #8a6b52;
+  color: #ffffff;
+}
+
+.petCard:hover .petInfo {
+  height: 140px;
+  transform: translateY(-10px);
+}
+
+.petCard:hover .petActions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .petsGallery {
+    grid-template-columns: 1fr;
+  }
+
+  .petCard {
+    width: 100%;
+    max-width: 320px;
+  }
+}

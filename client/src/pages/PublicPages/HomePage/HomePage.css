@@ -1,0 +1,217 @@
+body { 
+  margin: 0;
+  background-color: #f4efe8;
+  overflow-x: hidden;
+  font-family: "Raleway", sans-serif;
+}
+
+.home {
+  min-height: 100vh;
+  background: #fbf0e6be;
+  position: relative;
+}
+
+.serviceLink {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.hero {
+  width: 100%;
+  height: 290px;
+  display: grid;
+  grid-template-columns: 0fr 2fr;
+}
+
+.heroRight {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background-size: cover;
+  background-position: center;
+}
+
+.heroQuote {
+  position: absolute;
+  margin-left: 30%;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 500;
+  font-family: "Lora", serif;
+}
+
+.servicesHome {
+  position: relative;
+  padding: 300px 32px 250px;
+  display: flex;
+  gap: 120px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.serviceCardHome {
+  width: 320px;
+  height: 300px;
+  background: #BCD3CC;
+  border-radius: 26px;
+  padding: 160px 20px 36px;
+  text-align: center;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.serviceCardHome::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 45%,
+    rgba(255, 255, 255, 0.25) 50%,
+    rgba(255, 255, 255, 0) 55%
+  );
+  background-size: 200% 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.serviceCardHome:hover::before {
+  opacity: 1;
+  animation: shine 3s infinite;
+}
+
+.serviceCardHome:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.12),
+    0 10px 10px rgba(0, 0, 0, 0.05);
+}
+
+.serviceImgWrap {
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  overflow: hidden;
+  padding: 6px;
+  z-index: 2;
+  transition: transform 0.4s ease;
+}
+
+.serviceCardHome:hover .serviceImgWrap {
+  transform: translateX(-50%) translateY(-6px) scale(1.04);
+}
+
+.serviceImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.serviceText {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 12px;
+  transition: color 0.3s ease;
+}
+
+.serviceCardHome:hover .serviceText {
+  color: #1F1F1F;
+}
+
+.dogCorner {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 250px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes shine {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 200% 0%; }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .heroQuote {
+    margin-left: 0;
+    font-size: 26px;
+    text-align: center;
+    position: static;
+  }
+
+  .servicesHome {
+    flex-direction: column;
+    align-items: center;
+    gap: 240px;
+    padding: 300px 16px 180px;
+  }
+
+  .serviceCardHome {
+    width: 300px;
+    height: 300px;
+    padding: 160px 16px 32px;
+  }
+
+  .serviceImgWrap {
+    width: 260px;
+    height: 260px;
+    top: -130px;
+  }
+
+  .serviceText {
+    font-size: 22px;
+  }
+
+  .dogCorner {
+    display: none;
+  }
+}
+
+@media (min-width: 521px) and (max-width: 900px) {
+  .heroQuote {
+    margin-left: 40%;
+    font-size: 32px;
+  }
+
+  .servicesHome {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 120px;
+    padding: 300px 24px 260px;
+  }
+
+  .serviceCardHome {
+    width: 300px;
+    height: 300px;
+    padding: 160px 20px 36px;
+  }
+
+  .serviceImgWrap {
+    width: 260px;
+    height: 260px;
+    top: -130px;
+  }
+
+  .serviceText {
+    font-size: 24px;
+  }
+}

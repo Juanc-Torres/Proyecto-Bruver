@@ -1,0 +1,269 @@
+body {
+  background: #f4efe8;
+  font-family: "Raleway", sans-serif;
+}
+
+.worker-section {
+  min-height: calc(100vh - 160px);
+  padding: 40px 20px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.worker-section .title {
+  font-family: "Lora", serif;
+  color: #6bb3a7;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+.worker-section table {
+  width: 100%;
+  background: #ecd9c8;
+  border-radius: 20px;
+  padding: 18px 20px;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.worker-section .back-btn {
+  margin-top: 110px;
+}
+
+.title {
+  font-family: "Lora", serif;
+  color: #6bb3a7;
+   font-weight: 700; 
+  letter-spacing: 2px;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 900px;
+  background: #f3e5d6;
+  border-radius: 18px;
+  padding: 32px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.info-block {
+  flex: 1;
+}
+
+.info-block h3 {
+  font-family: "Lora", serif;
+  font-size: 22px;
+  color: #3a2f2a;
+  margin: 0;
+}
+
+.info-block h3,
+.edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.edit-btn {
+  background: none;
+  border: none;
+  color: #6bb3a7;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: rgba(166, 200, 183, 0.35);
+  color: #4A2E24;
+}
+
+table {
+  width: 100%;
+  background: #ecd9c8;
+  border-radius: 20px;
+  padding: 18px 20px;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+table td {
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #6a5a50;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+table tr:last-child td {
+  border-bottom: none;
+}
+
+.profile-img {
+  width: 260px;
+  height: 260px;
+  border-radius: 18px;
+  background: #dedede;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+.options-wrapper {
+  margin-top: 90px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  width: 100%;
+  align-items: center;
+}
+
+.row-top,
+.row-bottom {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+
+.option-card {
+  width: 220px;
+  height: 160px;
+  background: #ffffff;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  padding-top: 36px;
+  transition: transform 0.25s ease;
+}
+
+.option-card i {
+  font-size: 64px;
+  color: #000;
+  margin: 0;
+  line-height: 1;
+  display: block;
+}
+
+
+.option-header {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6bb3a7;
+  color: white;
+  padding: 10px 50px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 14px;
+  border-radius: 999px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.option-card::before,
+.option-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  border-radius: 22px;
+  z-index: -1;
+  transition: transform 0.25s ease;
+}
+
+.option-card::before {
+  transform: translateY(-4px) rotate(-2deg);
+}
+
+.option-card::after {
+  transform: translateY(4px) rotate(2deg);
+}
+
+.option-card:hover {
+  transform: rotate(2deg);
+}
+
+.option-card:hover::before {
+  transform: translateY(-8px) rotate(-4deg);
+}
+
+.option-card:hover::after {
+  transform: translateY(8px) rotate(4deg);
+}
+
+.back-btn {
+  margin-top: 110px;
+  background: rgba(108, 101, 94, 0.9);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.back-btn:hover {
+  background: #6bb3a7;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(107, 179, 167, 0.35);
+}
+
+
+@media (max-width: 768px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 20px;
+    gap: 18px;
+  }
+
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+  }
+
+  .info-block {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  table {
+    max-width: 320px;
+    text-align: center;
+  }
+
+  .row-top,
+  .row-bottom {
+    flex-direction: column;
+    gap: 48px; 
+  }
+
+  .back-btn {
+    margin-top: 80px;
+  }
+}
